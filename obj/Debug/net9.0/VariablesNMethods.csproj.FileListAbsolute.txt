@@ -1,0 +1,14 @@
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\bin\Debug\net9.0\VariablesNMethods.exe
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\bin\Debug\net9.0\VariablesNMethods.deps.json
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\bin\Debug\net9.0\VariablesNMethods.runtimeconfig.json
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\bin\Debug\net9.0\VariablesNMethods.dll
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\bin\Debug\net9.0\VariablesNMethods.pdb
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\obj\Debug\net9.0\VariablesNMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\obj\Debug\net9.0\VariablesNMethods.AssemblyInfoInputs.cache
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\obj\Debug\net9.0\VariablesNMethods.AssemblyInfo.cs
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\obj\Debug\net9.0\VariablesNMethods.csproj.CoreCompileInputs.cache
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\obj\Debug\net9.0\VariablesNMethods.dll
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\obj\Debug\net9.0\refint\VariablesNMethods.dll
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\obj\Debug\net9.0\VariablesNMethods.pdb
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\obj\Debug\net9.0\VariablesNMethods.genruntimeconfig.cache
+C:\Users\Ander\Github\C#-Projects\VariablesNMethods\obj\Debug\net9.0\ref\VariablesNMethods.dll
